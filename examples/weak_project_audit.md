@@ -49,6 +49,28 @@
 - Main reasons an employer would continue: there is at least some implementation work and a believable scope
 - Main reasons an employer would hesitate: generic framing, shallow evidence, and missing candidate-history context
 
+## Role Loading Mode
+
+- Mode: `Full committee mode`
+- Loaded roles: recruiter screener, hiring manager, senior engineer, product reviewer, evidence analyst, risk auditor
+- Non-run roles: none
+- Why this mode was used: the user asked for a full hiring-panel audit of one internship project
+
+## Target Role Pack Used
+
+- Pack: `Fullstack Engineering`
+- Why it was selected: the stated role direction is full-stack engineering
+- Role direction confidence: clear
+
+## Target-Role Fit Analysis
+
+- Target-role fit: `Weak fit`
+- Signals that support fit: frontend plus API surface and at least some persistence work
+- Gaps that reduce fit: thin end-to-end proof, weak workflow value, and shallow artifact depth
+- Strongest artifact for this target role: screenshots plus claimed full-stack repo
+- Weakest missing artifact for this target role: cross-layer architecture and testing evidence
+- Best alternative role direction if current target is weak: narrower frontend or junior web-support roles after reframing
+
 ## Hiring Committee Summary
 
 - Recruiter Screener: The project category is common and the current framing is too generic to stand out.
@@ -57,6 +79,14 @@
 - Product / User Value Reviewer: There is no strong user problem or workflow story yet.
 - Evidence Analyst: The artifact layer is thin.
 - Risk / Integrity Auditor: The project is resume-usable only after it is reframed and documented more honestly.
+
+## Committee Conflict Summary
+
+- Main agreement: the project is not yet strong enough to lead an internship resume
+- Main disagreement: the recruiter sees basic relevance while the technical and evidence roles see weak proof
+- Which role is most optimistic: Recruiter Screener
+- Which role is most skeptical: Evidence Analyst
+- How the disagreement changes the final recommendation: keep the project only if it can be tightened quickly; otherwise do not feature it prominently
 
 ## Score Breakdown
 
@@ -254,6 +284,17 @@
 - Hiring manager: What problem did this solve for a real user?
 - Engineer: What is production-ready about it, specifically?
 
+## Portfolio Project Ranking
+
+- Project: Generic full-stack class-style app
+- Best target role: Fullstack engineering intern
+- Target-role fit: `Weak fit`
+- Hiring signal: low
+- Evidence strength: weak
+- Main risk: common project category with shallow proof
+- Keep / Improve / Reframe / Remove: `Improve`
+- Priority: `1`
+
 ## Upgrade Plan
 
 ### 7-Day Plan
@@ -270,6 +311,26 @@
 
 - Task: redesign one feature based on user feedback or replace the project with a narrower, more defensible problem
 - Expected outcome: either a credible portfolio asset or a clear decision to move on
+
+## Targeted Portfolio Upgrade Plan
+
+### 7-Day Focus
+
+- Project or artifact to prioritize: sharper user problem and stronger project summary
+- Why this matters for the target role: fullstack hiring needs a believable end-to-end workflow, not generic CRUD phrasing
+- Concrete output: rewritten README opening and one role-specific resume bullet
+
+### 30-Day Focus
+
+- Project or artifact to prioritize: cross-layer architecture and testing proof
+- Why this matters for the target role: fullstack credibility depends on showing both frontend and backend depth
+- Concrete output: one flow diagram, one schema or API excerpt, one test artifact
+
+### 90-Day Focus
+
+- Project or artifact to prioritize: finish quality and differentiation
+- Why this matters for the target role: a weak fullstack project only improves if it becomes more complete and less interchangeable
+- Concrete output: clearer workflow, better polish, and one distinctive feature with real justification
 
 ## Resume Bullet Rewrite
 

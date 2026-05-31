@@ -49,6 +49,28 @@
 - Main reasons an employer would continue:
 - Main reasons an employer would hesitate:
 
+## Role Loading Mode
+
+- Mode:
+- Loaded roles:
+- Non-run roles:
+- Why this mode was used:
+
+## Target Role Pack Used
+
+- Pack:
+- Why it was selected:
+- Role direction confidence:
+
+## Target-Role Fit Analysis
+
+- Target-role fit: `Strong fit` | `Partial fit` | `Weak fit` | `Misaligned`
+- Signals that support fit:
+- Gaps that reduce fit:
+- Strongest artifact for this target role:
+- Weakest missing artifact for this target role:
+- Best alternative role direction if current target is weak:
+
 ## Hiring Committee Summary
 
 - Recruiter Screener:
@@ -57,6 +79,14 @@
 - Product / User Value Reviewer:
 - Evidence Analyst:
 - Risk / Integrity Auditor:
+
+## Committee Conflict Summary
+
+- Main agreement:
+- Main disagreement:
+- Which role is most optimistic:
+- Which role is most skeptical:
+- How the disagreement changes the final recommendation:
 
 ## Score Breakdown
 
@@ -96,6 +126,8 @@ For each category, include:
 - Why:
 
 ## Role-by-Role Audit
+
+In `Role-only mode`, include only the loaded role blocks here and list the non-run roles under `Role Loading Mode`.
 
 ### Recruiter Screener
 
@@ -220,6 +252,17 @@ For each category, include:
 - Hiring manager:
 - Engineer:
 
+## Portfolio Project Ranking
+
+- Project:
+- Best target role:
+- Target-role fit:
+- Hiring signal:
+- Evidence strength:
+- Main risk:
+- Keep / Improve / Reframe / Remove:
+- Priority:
+
 ## Upgrade Plan
 
 ### 7-Day Plan
@@ -236,6 +279,26 @@ For each category, include:
 
 - Task:
 - Expected outcome:
+
+## Targeted Portfolio Upgrade Plan
+
+### 7-Day Focus
+
+- Project or artifact to prioritize:
+- Why this matters for the target role:
+- Concrete output:
+
+### 30-Day Focus
+
+- Project or artifact to prioritize:
+- Why this matters for the target role:
+- Concrete output:
+
+### 90-Day Focus
+
+- Project or artifact to prioritize:
+- Why this matters for the target role:
+- Concrete output:
 
 ## Resume Bullet Rewrite
 

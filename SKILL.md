@@ -1,22 +1,29 @@
 ---
 name: projectfit-hiring-committee
-description: Use this skill when a user wants to audit a candidate's technical portfolio project and employer-side fit for internship, early-career, junior software engineering, data, AI, or technical job applications. The skill simulates a hiring committee with recruiter, hiring manager, senior engineer, product reviewer, evidence analyst, and risk auditor perspectives, and proactively asks for missing candidate, role, and company context before making high-confidence judgments.
+description: Use this skill when a user wants to audit a candidate's technical portfolio project, portfolio project set, or employer-side fit for internship, early-career, junior software engineering, data, AI, DevOps, or adjacent technical roles. The skill can run a full hiring committee, a single role review, or a target-role-pack audit, and it asks for missing role, company, and artifact context before making high-confidence judgments.
 ---
 
 # ProjectFit Hiring Committee
 
-Audit a candidate project the way a skeptical hiring panel would. Work from evidence first, separate facts from assumptions, and produce a structured project audit that helps the user decide whether to keep, improve, reframe, or replace the project.
+Audit a candidate project or portfolio the way a skeptical hiring panel would. Work from evidence first, separate facts from assumptions, and decide whether the project should be kept, improved, reframed, removed, or promoted as the main portfolio project for a target role.
 
 ## Workflow
 
-1. Normalize the user's freeform input into the intake fields from [templates/input_template.md](templates/input_template.md).
+1. Normalize the user's freeform input into the fields from [templates/input_template.md](templates/input_template.md).
 2. Mark each field as `Confirmed`, `Unclear`, or `Missing`.
-3. If high-impact candidate or employer context is missing, ask the smallest employer-side follow-up set needed before final scoring. Use [references/employer_fit_questions.md](references/employer_fit_questions.md).
-4. If the user cannot answer or wants a fast pass, continue with conservative employer-fit confidence and list the missing candidate-context questions explicitly.
-5. If critical evidence is missing, continue the audit but lower confidence and explicitly state what cannot be verified.
-6. Review the project and candidate from all six committee roles described in [references/committee_roles.md](references/committee_roles.md).
-7. Score the project using the rubric set in [rubrics/overall_score.md](rubrics/overall_score.md).
-8. Produce the final report using [templates/audit_report_template.md](templates/audit_report_template.md).
+3. Use [references/committee_orchestration.md](references/committee_orchestration.md) to choose the mode:
+   - `Full committee mode`
+   - `Role-only mode`
+   - `Evidence-only mode`
+   - `Risk-only mode`
+   - `Follow-up-question mode`
+4. If role direction is missing or ambiguous, ask the smallest high-value set of questions before loading a target-role pack.
+5. If role direction is known, load exactly one matching pack from `references/target_roles/`.
+6. If critical evidence is missing, continue conservatively and state what cannot be verified.
+7. Load the relevant role modules from `references/roles/`.
+8. Score the project using the 100-point rubric and add the employer-fit overlay.
+9. If the user supplied multiple projects, rank them and choose a primary portfolio project.
+10. Produce the final report using [templates/audit_report_template.md](templates/audit_report_template.md).
 
 ## Non-Negotiables
 
@@ -33,19 +40,21 @@ Collect these fields before scoring:
 
 - Target role
 - Role direction
-- Employment target: internship, full-time, contract, part-time, or undecided
+- Employment target
 - Candidate stage
-- Current skills
+- Education
 - Career history summary
+- Prior internships or work history
+- Current skills
 - Compensation target, if relevant
 - Location or remote preference, if relevant
+- Work authorization or major constraints, if relevant
 - Target company type, if known
-- Project description
-- Tech stack
-- Project artifacts
-- Target job description, optional but recommended
-- Time budget
 - Candidate goal
+- Time budget
+- One project or multiple projects
+- Project description, stack, and artifacts for each relevant project
+- Target job description, optional but recommended
 
 Classify evidence into three tiers:
 
@@ -57,13 +66,14 @@ If the user gives partial information, do not stop by default. Convert what they
 
 If the user only lists artifact names, treat that as evidence breadth, not evidence depth.
 
-Prioritize asking for missing employer-side context in this order:
+Prioritize asking for missing context in this order:
 
 - Role direction and employment target
 - Candidate stage and career history
 - Target company type and job description
 - Compensation target or level expectation
 - Location, remote preference, or work constraints
+- Artifact excerpts that prove the strongest claims
 
 Do not ask everything at once unless the user clearly wants a full intake form. Ask the highest-leverage questions first.
 
@@ -78,33 +88,35 @@ Before final scoring, build a short follow-up artifact request pack when importa
 
 ## Audit Method
 
-Review the same project through these roles:
+Use the orchestration rules in [references/committee_orchestration.md](references/committee_orchestration.md).
 
-- Recruiter Screener
-- Hiring Manager
-- Senior Engineer / Technical Interviewer
-- Product / User Value Reviewer
-- Evidence Analyst
-- Risk / Integrity Auditor
+Use the shared role contract in [references/role_interface.md](references/role_interface.md).
 
-Do not collapse the six roles into generic project feedback. Each role should make a different decision, trust different evidence, and reject the project for different reasons.
+Load only the role files needed for the current mode:
 
-Make every role reason from the employer side. They are not coaching the candidate in the abstract; they are deciding whether a company should continue, hesitate, or reject based on role fit, level fit, compensation realism, risk, and project quality.
+- [references/roles/recruiter_screener.md](references/roles/recruiter_screener.md)
+- [references/roles/hiring_manager.md](references/roles/hiring_manager.md)
+- [references/roles/senior_engineer.md](references/roles/senior_engineer.md)
+- [references/roles/product_value_reviewer.md](references/roles/product_value_reviewer.md)
+- [references/roles/evidence_analyst.md](references/roles/evidence_analyst.md)
+- [references/roles/risk_integrity_auditor.md](references/roles/risk_integrity_auditor.md)
 
-For each role:
+When role direction is known, load exactly one target-role pack using [references/target_role_pack_interface.md](references/target_role_pack_interface.md):
 
-- State the decision this role is trying to make.
-- State which evidence this role trusts most.
-- State what the role cares about.
-- List positive signals and negative signals.
-- Call out missing information.
-- State the fast-reject conditions if they are present.
-- State what would change this role's mind.
-- Generate likely screening or interview questions.
-- Assign a score with explicit point additions and subtractions.
-- Give concrete upgrade actions.
+- `Backend engineering`: [references/target_roles/backend_engineering.md](references/target_roles/backend_engineering.md)
+- `Frontend engineering`: [references/target_roles/frontend_engineering.md](references/target_roles/frontend_engineering.md)
+- `Fullstack engineering`: [references/target_roles/fullstack_engineering.md](references/target_roles/fullstack_engineering.md)
+- `Data analytics`: [references/target_roles/data_analytics.md](references/target_roles/data_analytics.md)
+- `Data engineering`: [references/target_roles/data_engineering.md](references/target_roles/data_engineering.md)
+- `AI / ML engineering`: [references/target_roles/ai_ml_engineering.md](references/target_roles/ai_ml_engineering.md)
+- `DevOps / platform`: [references/target_roles/devops_platform.md](references/target_roles/devops_platform.md)
+- `Product engineering`: [references/target_roles/product_engineering.md](references/target_roles/product_engineering.md)
 
-Use the detailed role guidance in [references/committee_roles.md](references/committee_roles.md).
+Do not collapse the six roles into generic project feedback. Each role should make a different employer-side decision, trust different evidence, and reject for different reasons.
+
+Keep role disagreements visible. Summarize them in `Committee Conflict Summary`.
+
+If the user supplies multiple projects, use [templates/project_selection_template.md](templates/project_selection_template.md) and [templates/portfolio_upgrade_plan_template.md](templates/portfolio_upgrade_plan_template.md) to rank and prioritize them.
 
 ## Scoring
 
@@ -141,6 +153,7 @@ Generate an employer-fit overlay in addition to the 100-point project score:
 - Compensation / Level Risk
 - Internship vs Full-Time Readiness
 - Employer Objection Map
+- Target-role fit
 
 This overlay does not change the arithmetic of the project score, but it can change the final recommendation.
 
@@ -152,29 +165,39 @@ Always include:
 2. Intake Summary
 3. Candidate Fit Intake
 4. Employer-Side Fit Summary
-5. Hiring Committee Summary
-6. Score Breakdown
-7. Role Target Realism
-8. Compensation / Level Risk
-9. Internship vs Full-Time Readiness
-10. Role-by-Role Audit
-11. Evidence Gaps
-12. Claim-to-Artifact Map
-13. Missing Candidate Context Questions
-14. Employer Objection Map
-15. Red Flags
-16. Interview Risk Questions
-17. Upgrade Plan for 7, 30, and 90 days
-18. Resume Bullet Rewrite
-19. README / Demo Suggestions
-20. Final Recommendation
+5. Role Loading Mode
+6. Target Role Pack Used
+7. Target-Role Fit Analysis
+8. Hiring Committee Summary
+9. Committee Conflict Summary
+10. Score Breakdown
+11. Role Target Realism
+12. Compensation / Level Risk
+13. Internship vs Full-Time Readiness
+14. Role-by-Role Audit
+15. Evidence Gaps
+16. Claim-to-Artifact Map
+17. Missing Candidate Context Questions
+18. Employer Objection Map
+19. Red Flags
+20. Interview Risk Questions
+21. Portfolio Project Ranking
+22. Upgrade Plan for 7, 30, and 90 days
+23. Targeted Portfolio Upgrade Plan
+24. Resume Bullet Rewrite
+25. README / Demo Suggestions
+26. Final Recommendation
 
-Use the verdict labels exactly as written in [templates/audit_report_template.md](templates/audit_report_template.md).
+Use:
+
+- [templates/role_audit_template.md](templates/role_audit_template.md) for per-role blocks
+- [templates/target_role_fit_template.md](templates/target_role_fit_template.md) for the role-pack overlay
+- [templates/project_selection_template.md](templates/project_selection_template.md) for multi-project ranking
 
 ## References
 
 - Use [references/artifact_checklist.md](references/artifact_checklist.md) to judge whether proof is strong enough.
 - Use [references/employer_fit_questions.md](references/employer_fit_questions.md) to decide what to ask before making employer-side judgments.
 - Use [references/project_quality_standards.md](references/project_quality_standards.md) when deciding whether the project is shallow, complete, interview-safe, or worth keeping.
-- Use [references/committee_roles.md](references/committee_roles.md) to keep each reviewer's information needs, rejection logic, and evidence standards distinct.
+- Use [references/committee_roles.md](references/committee_roles.md) as the role index and navigation file.
 - Use [templates/resume_bullet_template.md](templates/resume_bullet_template.md) and [templates/interview_questions_template.md](templates/interview_questions_template.md) for the supporting sections.

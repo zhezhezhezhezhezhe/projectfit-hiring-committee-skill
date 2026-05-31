@@ -49,6 +49,28 @@
 - Main reasons an employer would continue: there is at least a built prototype and some visible initiative
 - Main reasons an employer would hesitate: weak originality, weak evaluation evidence, and missing broader candidate context
 
+## Role Loading Mode
+
+- Mode: `Full committee mode`
+- Loaded roles: recruiter screener, hiring manager, senior engineer, product reviewer, evidence analyst, risk auditor
+- Non-run roles: none
+- Why this mode was used: the user asked for a full hiring-panel audit of one AI-targeted project
+
+## Target Role Pack Used
+
+- Pack: `AI / ML Engineering`
+- Why it was selected: the stated role direction is AI engineering
+- Role direction confidence: clear
+
+## Target-Role Fit Analysis
+
+- Target-role fit: `Weak fit`
+- Signals that support fit: visible model API integration and at least a complete request-response prototype
+- Gaps that reduce fit: no evaluation, no retrieval depth, no data reasoning, and high wrapper risk
+- Strongest artifact for this target role: inspected README and screenshots showing a working interface
+- Weakest missing artifact for this target role: evaluation evidence and failure analysis
+- Best alternative role direction if current target is weak: product engineering only if the workflow becomes more specific and honest
+
 ## Hiring Committee Summary
 
 - Recruiter Screener: The word “AI” will attract attention, but the project still looks generic on a fast read.
@@ -57,6 +79,14 @@
 - Product / User Value Reviewer: The user problem is vague and the workflow is not differentiated.
 - Evidence Analyst: Most important claims are unsupported.
 - Risk / Integrity Auditor: High collapse risk under technical questioning.
+
+## Committee Conflict Summary
+
+- Main agreement: the project should not currently anchor AI internship applications
+- Main disagreement: the recruiter sees some surface relevance while the technical and risk roles see severe weakness
+- Which role is most optimistic: Recruiter Screener
+- Which role is most skeptical: Risk / Integrity Auditor
+- How the disagreement changes the final recommendation: the project needs a major rebuild or replacement before it is safe for AI-targeted resumes
 
 ## Score Breakdown
 
@@ -262,6 +292,17 @@
 - Hiring manager: What concrete user problem does this solve that direct model access does not?
 - Engineer: How do you evaluate output quality and retrieval effectiveness?
 
+## Portfolio Project Ranking
+
+- Project: Generic AI assistant wrapper
+- Best target role: Product engineering after major reframing, not AI / ML engineering in current form
+- Target-role fit: `Weak fit`
+- Hiring signal: very low
+- Evidence strength: weak
+- Main risk: wrapper-level implementation with inflated AI framing
+- Keep / Improve / Reframe / Remove: `Replace`
+- Priority: `1`
+
 ## Upgrade Plan
 
 ### 7-Day Plan
@@ -278,6 +319,26 @@
 
 - Task: either deepen the project with measurable quality controls and domain-specific value or replace it with a technically stronger project
 - Expected outcome: a credible AI portfolio decision instead of a weak placeholder
+
+## Targeted Portfolio Upgrade Plan
+
+### 7-Day Focus
+
+- Project or artifact to prioritize: remove inflated AI language and document the real scope
+- Why this matters for the target role: AI hiring punishes wrapper-level overclaiming quickly
+- Concrete output: safer README, narrower project summary, explicit limitations section
+
+### 30-Day Focus
+
+- Project or artifact to prioritize: add evaluation and failure-case evidence
+- Why this matters for the target role: AI role fit depends on measurable quality and system understanding
+- Concrete output: evaluation examples, failure analysis, and architecture notes
+
+### 90-Day Focus
+
+- Project or artifact to prioritize: decide between deepening the engineering layer or replacing the project
+- Why this matters for the target role: without retrieval, evaluation, or domain-specific depth, the project remains weak
+- Concrete output: either a stronger AI workflow with proof or a different flagship project
 
 ## Resume Bullet Rewrite
 

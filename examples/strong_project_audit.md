@@ -49,6 +49,28 @@
 - Main reasons an employer would continue: relevant backend stack, concrete workflow, good artifact depth
 - Main reasons an employer would hesitate: weak adoption proof and missing broader candidate-history context
 
+## Role Loading Mode
+
+- Mode: `Full committee mode`
+- Loaded roles: recruiter screener, hiring manager, senior engineer, product reviewer, evidence analyst, risk auditor
+- Non-run roles: none
+- Why this mode was used: the user asked for a full hiring-panel audit of one flagship project
+
+## Target Role Pack Used
+
+- Pack: `Backend Engineering`
+- Why it was selected: the stated role direction is backend engineering
+- Role direction confidence: clear
+
+## Target-Role Fit Analysis
+
+- Target-role fit: `Strong fit`
+- Signals that support fit: API-first workflow, PostgreSQL schema, queueing, auth, deployment, and backend-specific artifact depth
+- Gaps that reduce fit: limited user-validation proof and light observability notes
+- Strongest artifact for this target role: inspected architecture diagram plus API documentation
+- Weakest missing artifact for this target role: failure-mode or operational walkthrough
+- Best alternative role direction if current target is weak: fullstack engineering as a secondary fit
+
 ## Hiring Committee Summary
 
 - Recruiter Screener: Clear backend relevance and strong keyword alignment. The project is understandable fast.
@@ -57,6 +79,14 @@
 - Product / User Value Reviewer: There is a real user workflow, although validation is based on student club pilots rather than broader usage.
 - Evidence Analyst: The claim set is mostly supported by visible artifacts.
 - Risk / Integrity Auditor: Low inflation risk if the candidate avoids overstating user adoption.
+
+## Committee Conflict Summary
+
+- Main agreement: the project is already strong enough to support backend internship applications
+- Main disagreement: product and risk reviewers want tighter usage wording than the technical reviewers require
+- Which role is most optimistic: Senior Engineer / Technical Interviewer
+- Which role is most skeptical: Product / User Value Reviewer
+- How the disagreement changes the final recommendation: the project is resume-ready now, but usage claims should stay conservative
 
 ## Score Breakdown
 
@@ -246,6 +276,17 @@
 - Hiring manager: What did you learn from real users, even if the project had limited adoption?
 - Engineer: How does the reminder flow behave if the queue or mail provider is unavailable?
 
+## Portfolio Project Ranking
+
+- Project: Study group scheduling app
+- Best target role: Backend engineering intern
+- Target-role fit: `Strong fit`
+- Hiring signal: high
+- Evidence strength: strong
+- Main risk: adoption language can outrun proof
+- Keep / Improve / Reframe / Remove: `Keep`
+- Priority: `1`
+
 ## Upgrade Plan
 
 ### 7-Day Plan
@@ -262,6 +303,26 @@
 
 - Task: Collect lightweight pilot feedback and add one feature based on it
 - Expected outcome: stronger product credibility and differentiation
+
+## Targeted Portfolio Upgrade Plan
+
+### 7-Day Focus
+
+- Project or artifact to prioritize: README architecture and safer usage wording
+- Why this matters for the target role: backend recruiters and interviewers need fast clarity and honest claim boundaries
+- Concrete output: rewritten README opening, one sequence diagram, one safer resume bullet
+
+### 30-Day Focus
+
+- Project or artifact to prioritize: testing and failure-handling artifacts
+- Why this matters for the target role: stronger backend signal comes from validation and non-happy-path reasoning
+- Concrete output: one test screenshot, one failure-mode note, one demo walkthrough
+
+### 90-Day Focus
+
+- Project or artifact to prioritize: operational maturity
+- Why this matters for the target role: stronger backend portfolios benefit from observability and runtime reasoning
+- Concrete output: monitoring notes, deployment checklist, and performance or scaling follow-up
 
 ## Resume Bullet Rewrite
 

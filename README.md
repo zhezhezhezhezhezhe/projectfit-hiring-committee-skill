@@ -1,6 +1,6 @@
 # ProjectFit Hiring Committee Skill
 
-`projectfit-hiring-committee` is a GitHub-ready Codex Skill that audits a candidate technical portfolio project and employer-side fit the way a real hiring panel would.
+`projectfit-hiring-committee` is a GitHub-ready Codex Skill that audits a candidate technical portfolio project, project set, and employer-side fit the way a real hiring panel would.
 
 It is built for internship and early-career software engineering, data, AI, and adjacent technical job applications. The Skill does not try to motivate the user. It tries to answer a narrower question: does this project create enough hiring signal to survive screening and technical discussion?
 
@@ -19,6 +19,8 @@ This Skill fixes that by simulating six reviewers with different incentives:
 
 Each role looks for different proof, different risks, and different reasons to reject or advance a project.
 
+It now also supports target-role packs so the same project can be judged differently for backend, frontend, fullstack, data, AI / ML, DevOps, or product-engineering applications.
+
 ## Who it is for
 
 - Students targeting internships
@@ -29,7 +31,7 @@ Each role looks for different proof, different risks, and different reasons to r
 
 ## How the committee works
 
-The Skill accepts freeform project information, converts it into a standard intake, asks follow-up questions when employer-side context is missing, identifies missing evidence, then runs a role-by-role audit. Scores are evidence-driven and penalties are explicit. Claims are not upgraded without proof.
+The Skill accepts freeform project or portfolio information, converts it into a standard intake, asks follow-up questions when employer-side context is missing, identifies missing evidence, then runs a role-by-role audit. Scores are evidence-driven and penalties are explicit. Claims are not upgraded without proof.
 
 The final report answers:
 
@@ -39,6 +41,8 @@ The final report answers:
 - Is there a real user problem and credible product framing?
 - What evidence is missing?
 - Which claims will collapse in an interview?
+- Which target role does this project actually support?
+- If there are multiple projects, which one should lead the resume?
 
 ## Required inputs
 
@@ -52,9 +56,11 @@ The final report answers:
 - Compensation target, if relevant
 - Location or remote preference, if relevant
 - Target company type, if known
+- Work authorization or major constraints, if relevant
 - Project description
 - Tech stack
 - Project artifacts
+- Multiple projects, if the candidate wants portfolio ranking
 - Target job description, optional but recommended
 - Time budget
 - Candidate goal
@@ -65,7 +71,11 @@ The final report answers:
 - Intake Summary with evidence tiers and next artifact pack
 - Candidate Fit Intake
 - Employer-Side Fit Summary
+- Role Loading Mode
+- Target Role Pack Used
+- Target-Role Fit Analysis
 - Hiring Committee Summary
+- Committee Conflict Summary
 - Score Breakdown
 - Role Target Realism
 - Compensation / Level Risk
@@ -77,7 +87,9 @@ The final report answers:
 - Employer Objection Map
 - Red Flags
 - Interview Risk Questions
+- Portfolio Project Ranking
 - Upgrade Plan for 7, 30, and 90 days
+- Targeted Portfolio Upgrade Plan
 - Resume Bullet Rewrite
 - README / Demo Suggestions
 - Final Recommendation
@@ -87,7 +99,7 @@ The final report answers:
 Example prompt:
 
 ```text
-Use $projectfit-hiring-committee to audit my portfolio project for backend internship applications.
+Use $projectfit-hiring-committee to audit my portfolio projects for backend internship applications.
 
 Target role: Backend engineering intern
 Role direction: Backend engineering
@@ -101,9 +113,10 @@ Target company type: Product-focused software companies
 Project description: Built a study group scheduling app for university clubs
 Tech stack: FastAPI, PostgreSQL, Redis, React, Docker, Render
 Project artifacts: GitHub repo, README, deployed demo, screenshots, 42 commits, architecture diagram
+Other projects: Weather dashboard, AI study-note summarizer
 Target job description: Optional pasted JD here
 Time budget: 30 days
-Candidate goal: Decide whether this project is strong enough for internship applications this summer
+Candidate goal: Decide which project should lead my internship resume this summer
 ```
 
 ## Repository structure
@@ -120,6 +133,8 @@ projectfit-hiring-committee-skill/
 ├── docs/
 ├── examples/
 ├── references/
+│   ├── roles/
+│   └── target_roles/
 ├── rubrics/
 └── templates/
 ```
@@ -127,8 +142,9 @@ projectfit-hiring-committee-skill/
 ## Roadmap
 
 - v0.1: Instruction-only Skill with templates, rubrics, references, and examples
-- v0.2: Tighter examples and more target-role variants
-- v0.3: Optional guidance packs for frontend, backend, data, and AI project categories
+- v0.2: Candidate context and employer-fit intake
+- v0.3: Split committee roles into modular review packs
+- v0.4: Add target-role packs and portfolio project ranking
 
 ## Limitations
 

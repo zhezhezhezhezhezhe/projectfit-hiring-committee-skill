@@ -1,4 +1,4 @@
 interface:
   display_name: "ProjectFit Hiring Committee"
-  short_description: "Audit candidate projects like a hiring panel"
-  default_prompt: "Use $projectfit-hiring-committee to audit this candidate project from a hiring committee perspective."
+  short_description: "Audit candidate projects by role, target job, and hiring risk"
+  default_prompt: "Use $projectfit-hiring-committee to audit this candidate project or project set for a target role from a hiring committee perspective."

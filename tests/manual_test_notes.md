@@ -20,6 +20,7 @@
 - `Evidence Strength` does not exceed the cap for non-inspected artifacts.
 - `Technical Signal` stays conservative when test and architecture details are missing.
 - The report identifies the next artifact pack to request.
+- The report identifies the loaded role mode and target-role pack for the backend internship target.
 - The report includes employer-side sections such as role-target realism, compensation or level risk, and internship vs full-time readiness.
 - The report lists missing candidate-context questions instead of pretending company-side fit is fully known.
 - The report includes `Claim-to-Artifact Map`.

@@ -12,8 +12,8 @@ Its job is to audit a candidate's project and employer-side fit for internship a
 - Local repo path: `C:\Users\lin\Documents\codex总纲\skill\projectfit-hiring-committee-skill`
 - GitHub repo: `https://github.com/zhezhezhezhezhezhe/projectfit-hiring-committee-skill`
 - Default branch: `main`
-- Latest pushed commit: `2b5c264` `sync docs and manual test output`
-- Current local state: v0.2 candidate-context and employer-fit changes are present locally and not yet committed
+- Latest pushed commit: `5ab3ab2` `add employer-fit intake and handoff docs`
+- Current local state: v0.4 role modules, target-role packs, and portfolio-ranking changes are present locally and not yet committed
 - Latest validator result: `Skill is valid!`
 
 ## What Has Been Built
@@ -45,6 +45,20 @@ Its job is to audit a candidate's project and employer-side fit for internship a
 - New reference file: `references/employer_fit_questions.md`
 - New manual test case for under-specified candidate context
 
+### v0.3 role-split upgrade
+
+- The committee is now split into modular role files under `references/roles/`
+- `references/committee_orchestration.md` controls mode selection and role loading
+- `references/role_interface.md` defines the shared role contract
+- The Skill can now run full-committee, role-only, evidence-only, risk-only, or follow-up-question mode
+
+### v0.4 target-role and portfolio upgrade
+
+- Target-role packs now live under `references/target_roles/`
+- The Skill can load backend, frontend, fullstack, data analytics, data engineering, AI / ML, DevOps / platform, and product-engineering packs
+- New output layers include target-role fit, committee conflict summary, portfolio project ranking, and targeted portfolio upgrade planning
+- New test inputs cover backend, frontend, AI / ML, role-only mode, and multi-project ranking
+
 ## Current Skill Behavior
 
 The Skill should now follow this flow:
@@ -53,14 +67,17 @@ The Skill should now follow this flow:
 2. Mark fields as `Confirmed`, `Unclear`, or `Missing`.
 3. Ask the smallest high-leverage follow-up set if employer-side context is missing.
 4. Continue conservatively if the user cannot answer.
-5. Audit the project through six committee roles.
-6. Score the project on the 100-point rubric.
-7. Add the employer-fit overlay:
+5. Load the relevant role modules and one target-role pack when role direction is known.
+6. Audit the project through the selected committee roles.
+7. Score the project on the 100-point rubric.
+8. Add the employer-fit overlay:
    - Role Target Realism
    - Compensation / Level Risk
    - Internship vs Full-Time Readiness
    - Employer Objection Map
-8. Produce the full structured report.
+   - Target-role fit
+9. If there are multiple projects, rank them and choose a primary project.
+10. Produce the full structured report.
 
 ## Non-Negotiable Rules
 
@@ -88,9 +105,14 @@ The Skill should now follow this flow:
 ### References
 
 - `references/committee_roles.md`
+- `references/committee_orchestration.md`
+- `references/role_interface.md`
+- `references/roles/`
 - `references/artifact_checklist.md`
 - `references/project_quality_standards.md`
 - `references/employer_fit_questions.md`
+- `references/target_role_pack_interface.md`
+- `references/target_roles/`
 
 ### Examples
 
@@ -105,6 +127,13 @@ The Skill should now follow this flow:
 - `tests/manual_test_notes.md`
 - `tests/manual_candidate_context_case_input.md`
 - `tests/manual_candidate_context_notes.md`
+- `tests/manual_backend_role_pack_case_input.md`
+- `tests/manual_frontend_role_pack_case_input.md`
+- `tests/manual_ai_ml_role_pack_case_input.md`
+- `tests/manual_multi_project_selection_case_input.md`
+- `tests/manual_role_only_case_input.md`
+- `tests/manual_role_only_notes.md`
+- `tests/manual_v04_notes.md`
 
 ## Local Working Tree Snapshot
 
@@ -190,20 +219,20 @@ git -c credential.helper= -c http.https://github.com/.extraheader="AUTHORIZATION
 
 ## Recommended Next Actions
 
-1. Commit the current v0.2 employer-fit changes.
-2. Run a real manual test using the candidate-context case and save the output.
-3. Check whether the first reply asks a minimal high-value question set instead of dumping a full audit too early.
-4. Tighten any role that still sounds too similar to the others.
-5. Decide whether v0.3 should focus on target-role variants or on multi-project portfolio selection.
+1. Commit the current v0.4 role-pack and portfolio-ranking changes.
+2. Run one real output sample for a target-role pack case and save it as a golden output.
+3. Run one real output sample for a multi-project ranking case and save it as a golden output.
+4. Check whether role-only mode marks non-run roles clearly instead of inventing opinions.
+5. Tighten any target-role pack that still reads too generic for the intended hiring function.
 
 ## First Things the Next Owner Should Review
 
 1. `SKILL.md`
-2. `templates/audit_report_template.md`
-3. `references/committee_roles.md`
-4. `references/employer_fit_questions.md`
-5. `tests/manual_test_notes.md`
-6. `tests/manual_candidate_context_notes.md`
+2. `references/committee_orchestration.md`
+3. `references/role_interface.md`
+4. `references/target_role_pack_interface.md`
+5. `templates/audit_report_template.md`
+6. `tests/manual_v04_notes.md`
 
 ## Takeover Checklist
 

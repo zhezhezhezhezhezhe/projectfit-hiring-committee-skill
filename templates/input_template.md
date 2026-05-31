@@ -17,6 +17,13 @@
 - Candidate goal:
 - Time budget:
 
+## Audit Mode
+
+- Requested mode: full committee | role-only | evidence-only | risk-only | follow-up-question mode
+- Requested single role, if any:
+- Role direction confidence: clear | inferred | unclear
+- Target-role pack to load:
+
 ## Project Summary
 
 - Project name:
@@ -25,6 +32,15 @@
 - Target user:
 - User problem:
 - Why this project exists:
+
+## Portfolio Context
+
+- Number of projects being evaluated:
+- Primary project candidate:
+- Other project names:
+- Current resume order, if any:
+- Project the candidate thinks is strongest:
+- Project the candidate is least sure about:
 
 ## Technical Shape
 
@@ -66,6 +82,12 @@
 - Keywords to match:
 - Expected responsibilities:
 - Likely screening criteria:
+
+## Target-Role Fit
+
+- Role-pack-specific signals already visible:
+- Role-pack-specific evidence still missing:
+- Best alternative role direction if current target looks weak:
 
 ## Evidence Boundaries
 

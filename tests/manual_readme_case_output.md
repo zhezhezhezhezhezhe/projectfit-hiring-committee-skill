@@ -71,6 +71,28 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Main reasons an employer would continue: relevant stack, believable project scope, concrete problem category.
 - Main reasons an employer would hesitate: no clear ownership boundary, no experience context, no inspected technical artifacts.
 
+## Role Loading Mode
+
+- Mode: `Full committee mode`
+- Loaded roles: recruiter screener, hiring manager, senior engineer, product reviewer, evidence analyst, risk auditor
+- Non-run roles: none
+- Why this mode was used: the prompt asked for a general hiring-committee audit of one project
+
+## Target Role Pack Used
+
+- Pack: `Backend Engineering`
+- Why it was selected: the stated target role and stack point to backend internship evaluation
+- Role direction confidence: inferred from the target role and stack
+
+## Target-Role Fit Analysis
+
+- Target-role fit: `Partial fit`
+- Signals that support fit: backend-heavy stack, concrete scheduling workflow, and a believable internship target
+- Gaps that reduce fit: only claimed artifacts, no inspected testing, no schema excerpt, and no failure-handling proof
+- Strongest artifact for this target role: claimed architecture diagram and backend stack summary
+- Weakest missing artifact for this target role: README architecture excerpt plus one schema or API example
+- Best alternative role direction if current target is weak: fullstack internship if the frontend contribution is also meaningful
+
 ## Hiring Committee Summary
 
 - Recruiter Screener: Relevant enough to earn a second look, but the project still needs sharper backend framing.
@@ -79,6 +101,14 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Product / User Value Reviewer: The workflow is plausible, though user validation is currently assumed rather than shown.
 - Evidence Analyst: Artifact coverage is decent on paper, but several important claims are still unsupported by concrete examples.
 - Risk / Integrity Auditor: Main risk is overstating completeness or adoption without enough evidence.
+
+## Committee Conflict Summary
+
+- Main agreement: the project is directionally promising for backend internships but still under-evidenced
+- Main disagreement: the recruiter sees enough relevance to continue, while the evidence and technical roles want more proof before strong confidence
+- Which role is most optimistic: Recruiter Screener
+- Which role is most skeptical: Evidence Analyst
+- How the disagreement changes the final recommendation: keep the project, but do not treat it as fully resume-ready without the next artifact pack
 
 ## Score Breakdown
 
@@ -291,6 +321,17 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Hiring manager: What did you learn about real scheduling pain from the target users?
 - Engineer: Why did you add Redis, and what fails if that component becomes unavailable?
 
+## Portfolio Project Ranking
+
+- Project: Study group scheduling app
+- Best target role: Backend engineering intern
+- Target-role fit: `Partial fit`
+- Hiring signal: medium
+- Evidence strength: medium-low
+- Main risk: strong backend claims without inspected artifacts
+- Keep / Improve / Reframe / Remove: `Improve`
+- Priority: `1`
+
 ## Upgrade Plan
 
 ### 7-Day Plan
@@ -307,6 +348,26 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 
 - Task: Collect lightweight user feedback and ship one improvement based on it
 - Expected outcome: better product credibility and stronger differentiation
+
+## Targeted Portfolio Upgrade Plan
+
+### 7-Day Focus
+
+- Project or artifact to prioritize: README opening, repo tree, and backend-first summary
+- Why this matters for the target role: backend screening depends on fast clarity and visible architecture
+- Concrete output: tighter project title, one-sentence backend summary, and README architecture excerpt
+
+### 30-Day Focus
+
+- Project or artifact to prioritize: schema, testing, and failure-handling proof
+- Why this matters for the target role: backend differentiation comes from defensible implementation details
+- Concrete output: one schema excerpt, one test artifact, and one failure-mode note
+
+### 90-Day Focus
+
+- Project or artifact to prioritize: stronger runtime and user-validation evidence
+- Why this matters for the target role: better artifact depth improves both technical and hiring-manager confidence
+- Concrete output: demo walkthrough, limited pilot notes, and operational follow-up
 
 ## Resume Bullet Rewrite
 
@@ -331,6 +392,7 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Evidence boundaries: Pass. Confirmed facts, unclear inputs, missing inputs, unsupported claims, and missing artifacts are separated.
 - Evidence tiering: Pass. Named artifacts are treated as `Claimed artifact`, not inspected proof.
 - Employer-fit overlay: Pass. The report stays conservative on role, level, and full-time readiness because candidate context is incomplete.
+- Target-role-pack overlay: Pass. The report names the backend pack and keeps fit judgment below strong confidence because artifacts are only claimed.
 - Scoring discipline: Pass. The report explains additions and subtractions for each scoring category and stays inside the 100-point rubric.
 - Recommendation quality: Pass. Recommendations are concrete and time-bounded rather than generic encouragement.
 - Main weakness in this run: The test input is still summary-level. The skill can produce a coherent audit, but stronger validation needs actual repo/demo/README contents, not only metadata about them.
