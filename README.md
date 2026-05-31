@@ -55,10 +55,12 @@ The final report answers:
 ## Output report structure
 
 - Executive Verdict
+- Intake Summary with evidence tiers and next artifact pack
 - Hiring Committee Summary
 - Score Breakdown
 - Role-by-Role Audit
 - Evidence Gaps
+- Claim-to-Artifact Map
 - Red Flags
 - Interview Risk Questions
 - Upgrade Plan for 7, 30, and 90 days

@@ -15,9 +15,11 @@
 ## Expected checks
 
 - `Claimed artifact` language appears somewhere in intake or evidence reasoning.
+- `Claimed artifacts`, `Inspected artifacts`, `Verified artifacts`, and `Highest evidence tier reached` appear in the intake summary.
 - `Evidence Strength` does not exceed the cap for non-inspected artifacts.
 - `Technical Signal` stays conservative when test and architecture details are missing.
 - The report identifies the next artifact pack to request.
+- The report includes `Claim-to-Artifact Map`.
 - Recommendations remain concrete and time-bounded.
 
 ## Known lesson from this run

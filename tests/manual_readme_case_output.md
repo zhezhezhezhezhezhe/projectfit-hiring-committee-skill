@@ -35,8 +35,13 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Candidate goal: Decide whether this project is strong enough for internship applications this summer
 - Time budget: 30 days
 - Confirmed facts: backend-oriented target role, study-group scheduling use case, FastAPI/PostgreSQL/Redis/React/Docker/Render stack, artifact claims covering repo/README/demo/screenshots/42 commits/architecture diagram
+- Claimed artifacts: GitHub repo, README, deployed demo, screenshots, 42 commits, architecture diagram
+- Inspected artifacts: none
+- Verified artifacts: none
 - Unclear inputs: who the real users were, whether the app was actually used, what testing exists, what the candidate personally implemented, how reminders or scheduling conflicts are handled, whether the deployed demo still works
 - Missing inputs: target JD, README depth, code structure details, test evidence, demo walkthrough, failure handling notes
+- Highest evidence tier reached: `Claimed artifact`
+- Next artifact pack to request: README opening, repo tree, one architecture or request-flow excerpt, one schema or API excerpt, one testing artifact, one demo walkthrough note
 
 ## Hiring Committee Summary
 
@@ -179,6 +184,29 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Missing artifact: user notes, trial feedback, or even one observed workflow story
 - Why it matters: product credibility and hiring-manager confidence stay capped without this
 
+## Claim-to-Artifact Map
+
+- Claim: The project has enough backend depth to support internship discussion
+- Current proof: candidate-provided stack summary and named artifacts only
+- Evidence tier: `Claimed artifact`
+- Confidence: Medium-low
+- Safe wording now: Backend-oriented scheduling project with likely API, persistence, and deployment work
+- What artifact would upgrade this claim: README architecture section, repo tree, one schema or API excerpt, and one testing artifact
+
+- Claim: The scheduling logic is technically interesting
+- Current proof: scheduling domain description plus Redis in the stack
+- Evidence tier: `Claimed artifact`
+- Confidence: Low
+- Safe wording now: Scheduling project that may include conflict handling or reminder logic
+- What artifact would upgrade this claim: sequence diagram, conflict-resolution explanation, schema excerpt, or code walkthrough
+
+- Claim: The project solves a real user pain in practice
+- Current proof: candidate narrative only
+- Evidence tier: `Claimed artifact`
+- Confidence: Low
+- Safe wording now: Project aimed at a believable coordination problem for university clubs
+- What artifact would upgrade this claim: user notes, pilot feedback, or one concrete before-and-after workflow story
+
 ## Red Flags
 
 - Red flag: Artifact list is stronger than the evidence detail currently shown
@@ -235,8 +263,9 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 
 ## Output Check
 
-- Template coverage: Pass. The output covers all 11 required sections from `templates/audit_report_template.md`.
+- Template coverage: Pass. The output covers the current required sections from `templates/audit_report_template.md`, including `Claim-to-Artifact Map`.
 - Evidence boundaries: Pass. Confirmed facts, unclear inputs, missing inputs, unsupported claims, and missing artifacts are separated.
+- Evidence tiering: Pass. Named artifacts are treated as `Claimed artifact`, not inspected proof.
 - Scoring discipline: Pass. The report explains additions and subtractions for each scoring category and stays inside the 100-point rubric.
 - Recommendation quality: Pass. Recommendations are concrete and time-bounded rather than generic encouragement.
 - Main weakness in this run: The test input is still summary-level. The skill can produce a coherent audit, but stronger validation needs actual repo/demo/README contents, not only metadata about them.
