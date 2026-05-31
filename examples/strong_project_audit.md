@@ -9,7 +9,15 @@
 ## Intake Summary
 
 - Target role: Backend engineering intern
+- Role direction: Backend engineering
+- Employment target: Internship
 - Candidate stage: Computer science junior
+- Education: computer science degree in progress
+- Career history summary: strong student candidate with one flagship project and no stated full-time work history
+- Prior internships or work history: not provided
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
 - Candidate goal: Use one flagship project for summer internship applications
 - Time budget: 30 days for final polish
 - Confirmed facts: Public GitHub repository, deployed demo, clear README, PostgreSQL schema, API docs, 58 commits across 7 weeks, screenshots, architecture diagram, basic integration tests
@@ -20,6 +28,26 @@
 - Missing inputs: None that block the audit
 - Highest evidence tier reached: `Inspected artifact`
 - Next artifact pack to request: pilot-feedback notes and a short walkthrough video to strengthen adoption and evidence depth
+
+## Candidate Fit Intake
+
+- Employment target: internship
+- Role direction: backend engineering
+- Candidate stage: computer science junior
+- Career-history signal: credible student-stage profile for internship applications
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
+- Constraints or deal breakers: none stated
+- Missing candidate context that materially affects employer judgment: prior internship history, geography, work constraints, and company target
+
+## Employer-Side Fit Summary
+
+- Recruiter-level fit: strong for backend internship screening
+- Hiring-manager-level fit: good signal for intern-level usefulness and ownership
+- Technical-level fit: strong enough for internship interviews, not automatically enough for junior full-time roles
+- Main reasons an employer would continue: relevant backend stack, concrete workflow, good artifact depth
+- Main reasons an employer would hesitate: weak adoption proof and missing broader candidate-history context
 
 ## Hiring Committee Summary
 
@@ -61,6 +89,26 @@
   Points subtracted: user-adoption wording needs caution
   Score rationale: Low risk with one claim-boundary issue
 - Total: `86/100`
+
+## Role Target Realism
+
+- Current target realism: `Strong`
+- Reason: this project aligns well with backend internship expectations for a junior-level student.
+- Better target if current target is mismatched: keep backend internship as the primary target; junior full-time should be secondary unless more experience exists.
+
+## Compensation / Level Risk
+
+- Compensation target: not provided
+- Compensation realism: `Not provided`
+- Level target: internship
+- Level realism: `Realistic`
+- Reason: the visible proof supports a strong internship case, but there is not enough broader experience context to assume junior full-time compensation leverage.
+
+## Internship vs Full-Time Readiness
+
+- Internship readiness: `Ready`
+- Full-time readiness: `Borderline`
+- Why: the project is already resume-safe for internship use, but full-time readiness depends on broader candidate history and deeper production-like evidence.
 
 ## Role-by-Role Audit
 
@@ -169,6 +217,22 @@
 - Confidence: Low
 - Safe wording now: Pilot-oriented scheduling project for university clubs
 - What artifact would upgrade this claim: pilot notes, testimonials, or usage evidence
+
+## Missing Candidate Context Questions
+
+- Must-ask before high-confidence employer judgment: Have you had prior internships or team engineering experience, and what company types are you targeting?
+- Strongly recommended follow-ups: What locations are you applying in, what did you personally build versus any collaborators, and what compensation or level expectations do you have?
+- Optional follow-ups: Are there work-authorization constraints, and is this your flagship project because of impact, technical depth, or lack of other signals?
+
+## Employer Objection Map
+
+- Likely employer objection: Strong project, but unclear whether the candidate has broader team or internship experience.
+- Why it appears: the project is well-presented, but the surrounding candidate-history context is missing.
+- What evidence or change would reduce it: prior internship details, team collaboration examples, or clearer ownership notes.
+
+- Likely employer objection: Adoption claims may be slightly stronger than the proof.
+- Why it appears: external usage is described more strongly than the artifact set proves.
+- What evidence or change would reduce it: pilot notes, testimonials, or usage records.
 
 ## Red Flags
 

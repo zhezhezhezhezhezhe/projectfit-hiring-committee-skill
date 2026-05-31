@@ -9,7 +9,15 @@
 ## Intake Summary
 
 - Target role: AI engineering intern
+- Role direction: AI engineering
+- Employment target: Internship
 - Candidate stage: Self-taught developer
+- Education: self-taught
+- Career history summary: candidate is relying heavily on this project as a primary AI signal
+- Prior internships or work history: not provided
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
 - Candidate goal: Show AI relevance quickly
 - Time budget: 45 days
 - Confirmed facts: public repository, chatbot UI, model API integration, landing-page style README, screenshots
@@ -20,6 +28,26 @@
 - Missing inputs: tests, architecture diagram, benchmark results, meaningful user workflow, original data work, interview-safe explanation of design choices
 - Highest evidence tier reached: `Inspected artifact`
 - Next artifact pack to request: architecture notes, evaluation examples, benchmark prompts, one failure-case walkthrough
+
+## Candidate Fit Intake
+
+- Employment target: internship
+- Role direction: AI engineering
+- Candidate stage: self-taught developer
+- Career-history signal: weak because no broader work, research, or internship context is shown
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
+- Constraints or deal breakers: none stated
+- Missing candidate context that materially affects employer judgment: prior experience, employer target, location constraints, and what role level the candidate is actually aiming for
+
+## Employer-Side Fit Summary
+
+- Recruiter-level fit: the AI label may create initial interest, but the project is too generic to create strong confidence
+- Hiring-manager-level fit: weak because it does not yet show team-relevant usefulness or differentiated problem solving
+- Technical-level fit: weak because the visible system depth is too shallow for AI-intern credibility
+- Main reasons an employer would continue: there is at least a built prototype and some visible initiative
+- Main reasons an employer would hesitate: weak originality, weak evaluation evidence, and missing broader candidate context
 
 ## Hiring Committee Summary
 
@@ -61,6 +89,26 @@
   Points subtracted: inflated language, weak originality, and likely inability to defend internals
   Score rationale: high risk
 - Total: `35/100`
+
+## Role Target Realism
+
+- Current target realism: `Borderline`
+- Reason: AI internship is not impossible, but the current project is too weak to support that target confidently.
+- Better target if current target is mismatched: broader software internships or a rebuilt AI project with evaluation depth.
+
+## Compensation / Level Risk
+
+- Compensation target: not provided
+- Compensation realism: `Not provided`
+- Level target: internship
+- Level realism: `Needs stronger proof`
+- Reason: the candidate does not yet have enough visible AI depth to justify confident employer-side screening even at the internship layer.
+
+## Internship vs Full-Time Readiness
+
+- Internship readiness: `Not ready`
+- Full-time readiness: `Not ready`
+- Why: the current project is too generic and under-evidenced to serve as a reliable employer-side signal for either track.
 
 ## Role-by-Role Audit
 
@@ -177,6 +225,22 @@
 - Confidence: Low
 - Safe wording now: Narrow assistant prototype with unproven value
 - What artifact would upgrade this claim: workflow outcomes, before-and-after examples, or user evaluation evidence
+
+## Missing Candidate Context Questions
+
+- Must-ask before high-confidence employer judgment: Are you targeting AI internship roles specifically, and what prior data, ML, software, or research experience do you have beyond this project?
+- Strongly recommended follow-ups: What company types are you targeting, what location constraints do you have, and what part of the AI stack do you want employers to trust you with?
+- Optional follow-ups: Do you have compensation or level expectations that assume stronger AI depth, and are there other projects with more defensible signal?
+
+## Employer Objection Map
+
+- Likely employer objection: This is another shallow AI wrapper with no differentiated signal.
+- Why it appears: the project has generic workflow, weak evaluation evidence, and little visible technical substance.
+- What evidence or change would reduce it: evaluation results, architecture depth, and a more constrained domain workflow.
+
+- Likely employer objection: The candidate may be aiming at AI roles without enough underlying depth.
+- Why it appears: no broader candidate-history context and no strong project-level proof.
+- What evidence or change would reduce it: prior technical work, deeper system implementation, or a stronger project replacement.
 
 ## Red Flags
 

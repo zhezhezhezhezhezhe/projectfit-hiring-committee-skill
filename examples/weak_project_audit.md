@@ -9,7 +9,15 @@
 ## Intake Summary
 
 - Target role: Full-stack engineering intern
+- Role direction: Full-stack engineering
+- Employment target: Internship
 - Candidate stage: Bootcamp graduate
+- Education: bootcamp training
+- Career history summary: early-career candidate with limited visible differentiation
+- Prior internships or work history: not provided
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
 - Candidate goal: Add one project to resume quickly
 - Time budget: 21 days
 - Confirmed facts: GitHub repository exists, React frontend exists, Express API exists, screenshots exist, 12 commits
@@ -20,6 +28,26 @@
 - Missing inputs: target JD, clear user problem, architecture explanation, proof of original design choices
 - Highest evidence tier reached: `Claimed artifact`
 - Next artifact pack to request: README opening, repo tree, one schema or API excerpt, one test artifact, one demo walkthrough note
+
+## Candidate Fit Intake
+
+- Employment target: internship
+- Role direction: full-stack engineering
+- Candidate stage: bootcamp graduate
+- Career-history signal: weak beyond the project itself because no work or internship context is shown
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
+- Constraints or deal breakers: none stated
+- Missing candidate context that materially affects employer judgment: prior experience, geography, employer target, and realistic level expectations
+
+## Employer-Side Fit Summary
+
+- Recruiter-level fit: understandable but undifferentiated for internship screening
+- Hiring-manager-level fit: uncertain because ownership and usefulness are still weakly proved
+- Technical-level fit: below strong internship confidence right now
+- Main reasons an employer would continue: there is at least some implementation work and a believable scope
+- Main reasons an employer would hesitate: generic framing, shallow evidence, and missing candidate-history context
 
 ## Hiring Committee Summary
 
@@ -61,6 +89,26 @@
   Points subtracted: current bullet language overclaims “production-ready”
   Score rationale: Manageable risk, but current wording is unsafe
 - Total: `49/100`
+
+## Role Target Realism
+
+- Current target realism: `Borderline`
+- Reason: internship-level targeting is more believable than full-time, but the current project does not yet create strong internship signal either.
+- Better target if current target is mismatched: narrower internship or apprenticeship-style roles after the project is tightened.
+
+## Compensation / Level Risk
+
+- Compensation target: not provided
+- Compensation realism: `Not provided`
+- Level target: internship
+- Level realism: `Needs stronger proof`
+- Reason: the project and missing experience context do not yet support confident employer-side screening even for internship roles.
+
+## Internship vs Full-Time Readiness
+
+- Internship readiness: `Borderline`
+- Full-time readiness: `Not ready`
+- Why: there is some project effort here, but not enough differentiation, evidence, or candidate-history support for a strong employer-side yes.
 
 ## Role-by-Role Audit
 
@@ -173,6 +221,22 @@
 - Confidence: Low
 - Safe wording now: Project aimed at a defined workflow, pending clearer user validation
 - What artifact would upgrade this claim: user notes, workflow evidence, and comparison against alternatives
+
+## Missing Candidate Context Questions
+
+- Must-ask before high-confidence employer judgment: What type of engineering role are you actually targeting, and do you have any internships, freelance work, or team experience beyond this project?
+- Strongly recommended follow-ups: What company types are you applying to, what location constraints do you have, and what do you want employers to believe you can own?
+- Optional follow-ups: Do you have compensation expectations that might change the level of scrutiny, and are there stronger projects in your portfolio than this one?
+
+## Employer Objection Map
+
+- Likely employer objection: The project looks too generic to justify an interview slot over other early-career applicants.
+- Why it appears: common project category, weak evidence layer, and no surrounding candidate-history advantages.
+- What evidence or change would reduce it: tighter user framing, better artifacts, and stronger ownership proof.
+
+- Likely employer objection: The candidate may not yet be ready even for internship-level differentiation.
+- Why it appears: no prior experience context and shallow technical evidence.
+- What evidence or change would reduce it: tests, deployment proof, clearer architecture, and any prior team or client work.
 
 ## Red Flags
 

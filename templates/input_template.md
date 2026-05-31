@@ -3,8 +3,17 @@
 ## Candidate Context
 
 - Target role:
+- Role direction:
+- Employment target:
 - Candidate stage:
+- Education:
+- Career history summary:
+- Prior internships or work history:
 - Current skills:
+- Compensation target:
+- Location or remote preference:
+- Work authorization or major constraints:
+- Target company type:
 - Candidate goal:
 - Time budget:
 
@@ -51,6 +60,9 @@
 ## Target Job Match
 
 - Target job description:
+- Target company or company type:
+- Team or function target:
+- Level target:
 - Keywords to match:
 - Expected responsibilities:
 - Likely screening criteria:

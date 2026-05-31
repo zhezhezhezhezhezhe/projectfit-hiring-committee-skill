@@ -1,6 +1,6 @@
 # ProjectFit Hiring Committee Skill
 
-`projectfit-hiring-committee` is a GitHub-ready Codex Skill that audits a candidate technical portfolio project the way a real hiring panel would.
+`projectfit-hiring-committee` is a GitHub-ready Codex Skill that audits a candidate technical portfolio project and employer-side fit the way a real hiring panel would.
 
 It is built for internship and early-career software engineering, data, AI, and adjacent technical job applications. The Skill does not try to motivate the user. It tries to answer a narrower question: does this project create enough hiring signal to survive screening and technical discussion?
 
@@ -29,7 +29,7 @@ Each role looks for different proof, different risks, and different reasons to r
 
 ## How the committee works
 
-The Skill accepts freeform project information, converts it into a standard intake, identifies missing evidence, then runs a role-by-role audit. Scores are evidence-driven and penalties are explicit. Claims are not upgraded without proof.
+The Skill accepts freeform project information, converts it into a standard intake, asks follow-up questions when employer-side context is missing, identifies missing evidence, then runs a role-by-role audit. Scores are evidence-driven and penalties are explicit. Claims are not upgraded without proof.
 
 The final report answers:
 
@@ -43,8 +43,15 @@ The final report answers:
 ## Required inputs
 
 - Target role
+- Role direction
+- Employment target
 - Candidate stage
+- Education or career stage detail
+- Career history summary
 - Current skills
+- Compensation target, if relevant
+- Location or remote preference, if relevant
+- Target company type, if known
 - Project description
 - Tech stack
 - Project artifacts
@@ -56,11 +63,18 @@ The final report answers:
 
 - Executive Verdict
 - Intake Summary with evidence tiers and next artifact pack
+- Candidate Fit Intake
+- Employer-Side Fit Summary
 - Hiring Committee Summary
 - Score Breakdown
+- Role Target Realism
+- Compensation / Level Risk
+- Internship vs Full-Time Readiness
 - Role-by-Role Audit
 - Evidence Gaps
 - Claim-to-Artifact Map
+- Missing Candidate Context Questions
+- Employer Objection Map
 - Red Flags
 - Interview Risk Questions
 - Upgrade Plan for 7, 30, and 90 days
@@ -76,8 +90,14 @@ Example prompt:
 Use $projectfit-hiring-committee to audit my portfolio project for backend internship applications.
 
 Target role: Backend engineering intern
+Role direction: Backend engineering
+Employment target: Internship
 Candidate stage: Computer science sophomore
+Career history summary: Course projects only, no prior internships
 Current skills: Python, FastAPI, PostgreSQL, Docker
+Compensation target: Standard summer internship range
+Location or remote preference: US remote or Bay Area hybrid
+Target company type: Product-focused software companies
 Project description: Built a study group scheduling app for university clubs
 Tech stack: FastAPI, PostgreSQL, Redis, React, Docker, Render
 Project artifacts: GitHub repo, README, deployed demo, screenshots, 42 commits, architecture diagram

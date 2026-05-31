@@ -31,7 +31,15 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 ## Intake Summary
 
 - Target role: Backend engineering intern
+- Role direction: Backend engineering
+- Employment target: Internship
 - Candidate stage: Computer science sophomore
+- Education: not provided beyond sophomore status
+- Career history summary: student-level candidate with no other history provided
+- Prior internships or work history: not provided
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
 - Candidate goal: Decide whether this project is strong enough for internship applications this summer
 - Time budget: 30 days
 - Confirmed facts: backend-oriented target role, study-group scheduling use case, FastAPI/PostgreSQL/Redis/React/Docker/Render stack, artifact claims covering repo/README/demo/screenshots/42 commits/architecture diagram
@@ -42,6 +50,26 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Missing inputs: target JD, README depth, code structure details, test evidence, demo walkthrough, failure handling notes
 - Highest evidence tier reached: `Claimed artifact`
 - Next artifact pack to request: README opening, repo tree, one architecture or request-flow excerpt, one schema or API excerpt, one testing artifact, one demo walkthrough note
+
+## Candidate Fit Intake
+
+- Employment target: internship
+- Role direction: backend engineering
+- Candidate stage: computer science sophomore
+- Career-history signal: early-stage candidate with no stated internships, work history, or team delivery experience
+- Compensation target: not provided
+- Location or remote preference: not provided
+- Target company type: not provided
+- Constraints or deal breakers: not provided
+- Missing candidate context that materially affects employer judgment: prior experience, company target, geography, work constraints, and compensation expectations
+
+## Employer-Side Fit Summary
+
+- Recruiter-level fit: plausible for internship screening because the role target and project direction are aligned, but the profile is still thin.
+- Hiring-manager-level fit: potentially useful as an internship candidate, but ownership and maturity signals need stronger proof.
+- Technical-level fit: enough to justify backend-intern discussion, not enough yet for stronger level claims.
+- Main reasons an employer would continue: relevant stack, believable project scope, concrete problem category.
+- Main reasons an employer would hesitate: no clear ownership boundary, no experience context, no inspected technical artifacts.
 
 ## Hiring Committee Summary
 
@@ -83,6 +111,26 @@ Candidate goal: Decide whether this project is strong enough for internship appl
   Points subtracted: adoption, ownership, testing, and production-readiness could easily be overstated
   Score rationale: Manageable risk if wording stays conservative
 - Total: `72/100`
+
+## Role Target Realism
+
+- Current target realism: `Strong`
+- Reason: backend internship is a believable target for a sophomore with a backend-oriented project and realistic time horizon.
+- Better target if current target is mismatched: n/a
+
+## Compensation / Level Risk
+
+- Compensation target: not provided
+- Compensation realism: `Not provided`
+- Level target: internship
+- Level realism: `Realistic`
+- Reason: the project can support internship positioning, but there is no basis for stronger compensation or level claims.
+
+## Internship vs Full-Time Readiness
+
+- Internship readiness: `Borderline`
+- Full-time readiness: `Not ready`
+- Why: the project is directionally strong for an internship candidate, but the evidence and experience layer are still too thin for high-confidence full-time positioning.
 
 ## Role-by-Role Audit
 
@@ -207,6 +255,22 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Safe wording now: Project aimed at a believable coordination problem for university clubs
 - What artifact would upgrade this claim: user notes, pilot feedback, or one concrete before-and-after workflow story
 
+## Missing Candidate Context Questions
+
+- Must-ask before high-confidence employer judgment: What exact backend role family are you targeting, what company types are you applying to, and what prior internship or team experience do you have?
+- Strongly recommended follow-ups: What did you personally build versus the frontend or deployment layer, what locations are you targeting, and what level or compensation expectations do you have?
+- Optional follow-ups: Are there work-authorization constraints, and are you optimizing more for brand, learning, compensation, or speed of landing interviews?
+
+## Employer Objection Map
+
+- Likely employer objection: The candidate may be too early-stage to stand out beyond a generic project-based internship application.
+- Why it appears: no experience context, no inspected artifact depth, and no explicit ownership boundary.
+- What evidence or change would reduce it: clearer ownership, stronger technical artifacts, and any prior team-based or internship signal.
+
+- Likely employer objection: The project sounds promising, but the company cannot tell whether the backend depth is real.
+- Why it appears: the stack is named, but the architecture and testing evidence were not inspected.
+- What evidence or change would reduce it: README architecture section, schema excerpt, test artifact, and one demo walkthrough.
+
 ## Red Flags
 
 - Red flag: Artifact list is stronger than the evidence detail currently shown
@@ -266,6 +330,7 @@ Candidate goal: Decide whether this project is strong enough for internship appl
 - Template coverage: Pass. The output covers the current required sections from `templates/audit_report_template.md`, including `Claim-to-Artifact Map`.
 - Evidence boundaries: Pass. Confirmed facts, unclear inputs, missing inputs, unsupported claims, and missing artifacts are separated.
 - Evidence tiering: Pass. Named artifacts are treated as `Claimed artifact`, not inspected proof.
+- Employer-fit overlay: Pass. The report stays conservative on role, level, and full-time readiness because candidate context is incomplete.
 - Scoring discipline: Pass. The report explains additions and subtractions for each scoring category and stays inside the 100-point rubric.
 - Recommendation quality: Pass. Recommendations are concrete and time-bounded rather than generic encouragement.
 - Main weakness in this run: The test input is still summary-level. The skill can produce a coherent audit, but stronger validation needs actual repo/demo/README contents, not only metadata about them.

@@ -10,6 +10,7 @@
 
 - The Skill should distinguish between artifact breadth and artifact depth.
 - The Skill should not over-score evidence strength when repo, README, demo, and diagram are only named.
+- The Skill should surface employer-side uncertainty when candidate context is incomplete.
 - The Skill should request the next highest-value artifacts instead of pretending inspection already happened.
 
 ## Expected checks
@@ -19,6 +20,8 @@
 - `Evidence Strength` does not exceed the cap for non-inspected artifacts.
 - `Technical Signal` stays conservative when test and architecture details are missing.
 - The report identifies the next artifact pack to request.
+- The report includes employer-side sections such as role-target realism, compensation or level risk, and internship vs full-time readiness.
+- The report lists missing candidate-context questions instead of pretending company-side fit is fully known.
 - The report includes `Claim-to-Artifact Map`.
 - Recommendations remain concrete and time-bounded.
 

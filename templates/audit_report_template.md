@@ -9,7 +9,15 @@
 ## Intake Summary
 
 - Target role:
+- Role direction:
+- Employment target:
 - Candidate stage:
+- Education:
+- Career history summary:
+- Prior internships or work history:
+- Compensation target:
+- Location or remote preference:
+- Target company type:
 - Candidate goal:
 - Time budget:
 - Confirmed facts:
@@ -20,6 +28,26 @@
 - Missing inputs:
 - Highest evidence tier reached:
 - Next artifact pack to request:
+
+## Candidate Fit Intake
+
+- Employment target:
+- Role direction:
+- Candidate stage:
+- Career-history signal:
+- Compensation target:
+- Location or remote preference:
+- Target company type:
+- Constraints or deal breakers:
+- Missing candidate context that materially affects employer judgment:
+
+## Employer-Side Fit Summary
+
+- Recruiter-level fit:
+- Hiring-manager-level fit:
+- Technical-level fit:
+- Main reasons an employer would continue:
+- Main reasons an employer would hesitate:
 
 ## Hiring Committee Summary
 
@@ -46,6 +74,26 @@ For each category, include:
 - Points added:
 - Points subtracted:
 - Score rationale:
+
+## Role Target Realism
+
+- Current target realism: `Strong` | `Borderline` | `Weak`
+- Reason:
+- Better target if current target is mismatched:
+
+## Compensation / Level Risk
+
+- Compensation target:
+- Compensation realism: `Realistic` | `Needs stronger proof` | `Risky / mismatched` | `Not provided`
+- Level target:
+- Level realism: `Realistic` | `Needs stronger proof` | `Risky / mismatched` | `Not provided`
+- Reason:
+
+## Internship vs Full-Time Readiness
+
+- Internship readiness: `Ready` | `Borderline` | `Not ready`
+- Full-time readiness: `Ready` | `Borderline` | `Not ready`
+- Why:
 
 ## Role-by-Role Audit
 
@@ -147,6 +195,18 @@ For each category, include:
 - Confidence:
 - Safe wording now:
 - What artifact would upgrade this claim:
+
+## Missing Candidate Context Questions
+
+- Must-ask before high-confidence employer judgment:
+- Strongly recommended follow-ups:
+- Optional follow-ups:
+
+## Employer Objection Map
+
+- Likely employer objection:
+- Why it appears:
+- What evidence or change would reduce it:
 
 ## Red Flags
 
