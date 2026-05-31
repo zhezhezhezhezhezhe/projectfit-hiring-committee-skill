@@ -1,0 +1,195 @@
+# Hiring Committee Project Audit Report
+
+## Executive Verdict
+
+- Verdict: `Strong / Resume-ready` | `Promising but needs work` | `Weak but salvageable` | `Not resume-ready`
+- Confidence level:
+- Reason in one paragraph:
+
+## Intake Summary
+
+- Target role:
+- Candidate stage:
+- Candidate goal:
+- Time budget:
+- Confirmed facts:
+- Claimed artifacts:
+- Inspected artifacts:
+- Verified artifacts:
+- Unclear inputs:
+- Missing inputs:
+- Highest evidence tier reached:
+- Next artifact pack to request:
+
+## Hiring Committee Summary
+
+- Recruiter Screener:
+- Hiring Manager:
+- Senior Engineer / Technical Interviewer:
+- Product / User Value Reviewer:
+- Evidence Analyst:
+- Risk / Integrity Auditor:
+
+## Score Breakdown
+
+- Role Fit: `/15`
+- Technical Signal: `/25`
+- Evidence Strength: `/20`
+- Project Depth: `/15`
+- Communication Quality: `/10`
+- Differentiation: `/10`
+- Risk Control: `/5`
+- Total: `/100`
+
+For each category, include:
+
+- Points added:
+- Points subtracted:
+- Score rationale:
+
+## Role-by-Role Audit
+
+### Recruiter Screener
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely screening questions:
+- Score:
+- Concrete upgrade suggestions:
+
+### Hiring Manager
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely interview questions:
+- Score:
+- Concrete upgrade suggestions:
+
+### Senior Engineer / Technical Interviewer
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely technical questions:
+- Score:
+- Concrete upgrade suggestions:
+
+### Product / User Value Reviewer
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely product questions:
+- Score:
+- Concrete upgrade suggestions:
+
+### Evidence Analyst
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely verification questions:
+- Score:
+- Concrete upgrade suggestions:
+
+### Risk / Integrity Auditor
+
+- Decision this role is making:
+- Evidence this role trusts most:
+- What this role cares about:
+- Positive signals:
+- Negative signals:
+- Missing information:
+- Fast reject reasons:
+- What would change this role's mind:
+- Likely pressure-test questions:
+- Score:
+- Concrete upgrade suggestions:
+
+## Evidence Gaps
+
+- Unsupported claim:
+- Missing artifact:
+- Why it matters:
+
+## Claim-to-Artifact Map
+
+- Claim:
+- Current proof:
+- Evidence tier:
+- Confidence:
+- Safe wording now:
+- What artifact would upgrade this claim:
+
+## Red Flags
+
+- Red flag:
+- Severity:
+- Why it hurts the candidate:
+
+## Interview Risk Questions
+
+- Recruiter:
+- Hiring manager:
+- Engineer:
+
+## Upgrade Plan
+
+### 7-Day Plan
+
+- Task:
+- Expected outcome:
+
+### 30-Day Plan
+
+- Task:
+- Expected outcome:
+
+### 90-Day Plan
+
+- Task:
+- Expected outcome:
+
+## Resume Bullet Rewrite
+
+- Safer bullet:
+- Stronger bullet only if evidence is added:
+- Evidence needed before using stronger bullet:
+
+## README / Demo Suggestions
+
+- Exact README additions:
+- Exact demo improvements:
+- Exact evidence improvements:
+
+## Final Recommendation
+
+- Recommendation: `Put this project on the resume now` | `Improve it first` | `Reframe it` | `Replace it with a stronger project`
+- Reason:

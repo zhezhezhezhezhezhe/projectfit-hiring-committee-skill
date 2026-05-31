@@ -1,0 +1,66 @@
+# Candidate Project Intake Template
+
+## Candidate Context
+
+- Target role:
+- Candidate stage:
+- Current skills:
+- Candidate goal:
+- Time budget:
+
+## Project Summary
+
+- Project name:
+- One-sentence description:
+- Longer description:
+- Target user:
+- User problem:
+- Why this project exists:
+
+## Technical Shape
+
+- Tech stack:
+- Core architecture:
+- Key features:
+- Data sources:
+- Deployment status:
+- Testing status:
+- Known limitations:
+
+## Artifacts
+
+- GitHub repository:
+- README:
+- Live demo:
+- Screenshots:
+- Video demo:
+- Commit history summary:
+- Architecture diagram:
+- API documentation:
+- Dataset or sample data:
+
+## Artifact Inspection Pack
+
+- README opening excerpt:
+- Repo tree or key folders:
+- One architecture or request-flow excerpt:
+- One schema, API, or core code excerpt:
+- One testing artifact:
+- One demo walkthrough note:
+
+## Target Job Match
+
+- Target job description:
+- Keywords to match:
+- Expected responsibilities:
+- Likely screening criteria:
+
+## Evidence Boundaries
+
+- Confirmed facts:
+- Claimed artifacts:
+- Inspected artifacts:
+- Verified artifacts:
+- Unclear claims:
+- Missing proof:
+- Candidate concerns:
